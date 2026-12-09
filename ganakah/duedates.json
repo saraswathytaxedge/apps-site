@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "published": "2026-11-24",
   "items": [
     {
@@ -192,7 +192,7 @@
       "applies": ["llp"],
       "rule": { "freq": "yearly", "start": "2026-05-30" },
       "holidayShift": "previous",
-      "source": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-11.html",
+      "source": "https://www.mca.gov.in/content/dam/mca/pdf/v3FAQs_20022022.pdf",
       "checkedOn": "2026-11-17"
     },
     {
@@ -203,7 +203,7 @@
       "applies": ["llp"],
       "rule": { "freq": "yearly", "start": "2026-10-30" },
       "holidayShift": "previous",
-      "source": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-8.html",
+      "source": "https://www.mca.gov.in/content/dam/mca/pdf/v3FAQs_20022022.pdf",
       "checkedOn": "2026-11-17"
     },
     {
