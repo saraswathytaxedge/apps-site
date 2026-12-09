@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "published": "2026-11-24",
+  "version": 4,
+  "published": "2026-12-09",
   "items": [
     {
       "id": "it-act-2025",
@@ -317,7 +317,7 @@
       "name": "MCA – LLP Form 11",
       "title": "LLP Form 11 annual return",
       "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-11.html",
-      "listingUrl": "https://www.mca.gov.in/",
+      "listingUrl": "https://www.mca.gov.in/content/dam/mca/pdf/v3FAQs_20022022.pdf",
       "usedFor": [
         "dueRoc"
       ]
@@ -328,7 +328,7 @@
       "name": "MCA – LLP Form 8",
       "title": "LLP Form 8 statement of account and solvency",
       "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-8.html",
-      "listingUrl": "https://www.mca.gov.in/",
+      "listingUrl": "https://www.mca.gov.in/content/dam/mca/pdf/v3FAQs_20022022.pdf",
       "usedFor": [
         "dueRoc"
       ]
@@ -457,7 +457,7 @@
       "name": "ESIC – contribution",
       "title": "ESIC contribution: employee 0.75%, employer 3.25% (from 01-07-2019), paid monthly",
       "url": "https://esic.gov.in/contribution",
-      "listingUrl": "https://www.esic.gov.in/",
+      "listingUrl": "https://esic.gov.in/coverage",
       "usedFor": [
         "salary",
         "duePfEsi"
@@ -599,7 +599,7 @@
       "title": "Holidays to be observed in Central Government Offices during the year 2026",
       "number": "O.M. F.No.12/2/2023-JCA",
       "date": "2025-07-03",
-      "url": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf",
+      "url": "https://dopt.gov.in/",
       "listingUrl": "https://dopt.gov.in/",
       "usedFor": [
         "holidaysCentral"
@@ -612,7 +612,7 @@
       "title": "Change in the date of holiday on account of Id-ul-Zuha (Bakrid)",
       "number": "O.M. F.No.12/3/2023-JCA",
       "date": "2026-05-22",
-      "url": "https://documents.doptcirculars.nic.in/D2/D02est/Change%20in%20the%20date%20of%20holiday%20of%20Id-ul-Zuhamg709.PDF",
+      "url": "https://dopt.gov.in/",
       "listingUrl": "https://dopt.gov.in/",
       "usedFor": [
         "holidaysCentral"

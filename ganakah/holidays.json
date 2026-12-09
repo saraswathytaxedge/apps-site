@@ -1,7 +1,7 @@
 {
- "version": 2,
+ "version": 3,
  "format": 2,
- "published": "2026-11-18",
+ "published": "2026-12-09",
  "lists": [
   {
    "id": "central-2026",
@@ -10,7 +10,7 @@
    "title": "Holidays to be observed in Central Government Offices during the year 2026",
    "order": "DoPT O.M. F.No.12/2/2023-JCA",
    "orderDate": "2025-07-03",
-   "link": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "link": "https://dopt.gov.in/"
   },
   {
    "id": "central-2026-bakrid",
@@ -19,7 +19,7 @@
    "title": "Change in the date of holiday on account of Id-ul-Zuha (Bakrid)",
    "order": "DoPT O.M. F.No.12/3/2023-JCA",
    "orderDate": "2026-05-22",
-   "link": "https://documents.doptcirculars.nic.in/D2/D02est/Change%20in%20the%20date%20of%20holiday%20of%20Id-ul-Zuhamg709.PDF"
+   "link": "https://dopt.gov.in/"
   },
   {
    "id": "central-2027",
@@ -67,7 +67,7 @@
    "name": "New Year's Day",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-01-01",
@@ -90,21 +90,21 @@
    "name": "Hazarat Ali's Birthday",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-01-14",
    "name": "Makar Sankranti",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-01-14",
    "name": "Magha Bihu / Pongal",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-01-15",
@@ -159,7 +159,7 @@
    "name": "Sri Panchami / Basant Panchami",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-01-26",
@@ -167,7 +167,7 @@
    "list": "central-2026",
    "kind": "compulsory",
    "national": true,
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-01-26",
@@ -190,7 +190,7 @@
    "name": "Guru Ravi Das's Birthday",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-02-01",
@@ -205,42 +205,42 @@
    "name": "Swami Dayananda Saraswati's Birthday",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-02-15",
    "name": "Maha Shivratri",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-02-19",
    "name": "Shivaji Jayanti",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-03-03",
    "name": "Holika Dahan",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-03-03",
    "name": "Dolyatra",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-03-19",
    "name": "Chaitra Sukladi / Gudi Padava / Ugadi / Cheti Chand",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-03-19",
@@ -263,14 +263,14 @@
    "name": "Jamat-ul-Vida",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-03-21",
    "name": "Id-ul-Fitr",
    "list": "central-2026",
    "kind": "compulsory",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-03-21",
@@ -293,7 +293,7 @@
    "name": "Mahavir Jayanti",
    "list": "central-2026",
    "kind": "compulsory",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-03-31",
@@ -324,7 +324,7 @@
    "name": "Good Friday",
    "list": "central-2026",
    "kind": "compulsory",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-04-03",
@@ -347,14 +347,14 @@
    "name": "Easter Sunday",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-04-14",
    "name": "Vaisakhi / Vishu / Meshadi (Tamil New Year's Day)",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-04-14",
@@ -377,7 +377,7 @@
    "name": "Vaisakhadi (Bengal) / Bahag Bihu (Assam)",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-04-23",
@@ -400,7 +400,7 @@
    "name": "Buddha Purnima",
    "list": "central-2026",
    "kind": "compulsory",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-05-01",
@@ -423,14 +423,14 @@
    "name": "Guru Rabindranath Tagore's Birthday",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-05-28",
    "name": "Id-ul-Zuha (Bakrid)",
    "list": "central-2026-bakrid",
    "kind": "compulsory",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Change%20in%20the%20date%20of%20holiday%20of%20Id-ul-Zuhamg709.PDF"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-05-28",
@@ -453,7 +453,7 @@
    "name": "Muharram",
    "list": "central-2026",
    "kind": "compulsory",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-06-26",
@@ -476,7 +476,7 @@
    "name": "Rath Yatra",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-08-15",
@@ -484,14 +484,14 @@
    "list": "central-2026",
    "kind": "compulsory",
    "national": true,
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-08-15",
    "name": "Parsi New Year's Day / Nauraz",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-08-15",
@@ -514,14 +514,14 @@
    "name": "Milad-un-Nabi (Prophet Mohammad's Birthday)",
    "list": "central-2026",
    "kind": "compulsory",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-08-26",
    "name": "Onam",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-08-26",
@@ -544,7 +544,7 @@
    "name": "Raksha Bandhan",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-09-04",
@@ -567,7 +567,7 @@
    "name": "Ganesh Chaturthi / Vinayaka Chaturthi",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-09-14",
@@ -591,7 +591,7 @@
    "list": "central-2026",
    "kind": "compulsory",
    "national": true,
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-10-02",
@@ -614,14 +614,14 @@
    "name": "Dussehra (Saptami)",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-10-19",
    "name": "Dussehra (Mahashtami)",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-10-19",
@@ -644,14 +644,14 @@
    "name": "Dussehra",
    "list": "central-2026",
    "kind": "compulsory",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-10-20",
    "name": "Dussehra (Mahanavami)",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-10-20",
@@ -674,28 +674,28 @@
    "name": "Maharishi Valmiki's Birthday",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-10-29",
    "name": "Karaka Chaturthi (Karwa Chauth)",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-11-08",
    "name": "Diwali (Deepavali)",
    "list": "central-2026",
    "kind": "compulsory",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-11-08",
    "name": "Naraka Chaturdasi",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-11-08",
@@ -710,56 +710,56 @@
    "name": "Govardhan Puja",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-11-11",
    "name": "Bhai Duj",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-11-15",
    "name": "Chhath Puja",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-11-24",
    "name": "Guru Nanak's Birthday",
    "list": "central-2026",
    "kind": "compulsory",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-11-24",
    "name": "Guru Teg Bahadur's Martyrdom Day",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-12-23",
    "name": "Hazarat Ali's Birthday",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-12-24",
    "name": "Christmas Eve",
    "list": "central-2026",
    "kind": "restricted",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-12-25",
    "name": "Christmas Day",
    "list": "central-2026",
    "kind": "compulsory",
-   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Holidays%20to%20be%20observed%20in%20Central%20Government%20Offices%20during%20the%20year%2020265vgBs.pdf"
+   "source": "https://dopt.gov.in/"
   },
   {
    "date": "2026-12-25",
